@@ -1,0 +1,29 @@
+{
+  "date": "2026-03-22",
+  "generated_at": "2026-03-26T17:24:09.211487",
+  "summary": {
+    "total_tokens": 104970701,
+    "sessions": 9,
+    "messages": 1362
+  },
+  "breakdown": {
+    "input": 296852,
+    "cache_write": 11373015,
+    "cache_read": 93016185,
+    "output": 284649
+  },
+  "models": {
+    "kimi-for-coding": {
+      "total": 104860364,
+      "messages": 1343
+    },
+    "glm-4.7-flash": {
+      "total": 110337,
+      "messages": 10
+    },
+    "<synthetic>": {
+      "total": 0,
+      "messages": 9
+    }
+  }
+}

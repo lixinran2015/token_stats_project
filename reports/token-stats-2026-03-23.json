@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-23",
+  "generated_at": "2026-03-26T17:24:09.466903",
+  "summary": {
+    "total_tokens": 152620815,
+    "sessions": 1,
+    "messages": 1918
+  },
+  "breakdown": {
+    "input": 21403668,
+    "cache_write": 17975587,
+    "cache_read": 112874487,
+    "output": 367073
+  },
+  "models": {
+    "kimi-for-coding": {
+      "total": 152620815,
+      "messages": 1918
+    }
+  }
+}

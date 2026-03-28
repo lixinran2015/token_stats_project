@@ -1,0 +1,25 @@
+{
+  "date": "2026-03-21",
+  "generated_at": "2026-03-26T17:24:08.954837",
+  "summary": {
+    "total_tokens": 1476145,
+    "sessions": 13,
+    "messages": 90
+  },
+  "breakdown": {
+    "input": 1467783,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 8362
+  },
+  "models": {
+    "glm-4.7-flash": {
+      "total": 1476145,
+      "messages": 82
+    },
+    "<synthetic>": {
+      "total": 0,
+      "messages": 8
+    }
+  }
+}
